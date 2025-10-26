@@ -1,0 +1,19 @@
+# Build folders
+bin
+obj
+
+# User-specific files
+.vs
+.idea
+.user
+.suo
+
+# Logs
+.log
+
+# Secrets
+appsettings.Development.json
+.db
+
+# Test coverage
+TestResults
